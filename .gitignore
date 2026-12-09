@@ -1,0 +1,14 @@
+node_modules/
+.claude/
+CLAUDE.md
+.env
+*.log
+uploads/evidence/
+dist/
+.quasar/
+.vscode/
+security/
+~$*.docx
+*.env.docker.local
+*.env.docker
+.aider*

@@ -1,0 +1,4 @@
+title,severity,technique_id,technique_name,tactic_id,tactic_name,procedure,tools,detection_status,detection_method
+Kerberoasting SPN Scan,high,T1558.003,Kerberoasting,TA0006,Credential Access,Extracted TGS tickets for crackable SPNs,Rubeus,detected,SIEM alert on anomalous TGS requests
+DCSync Attack,critical,T1003.006,DCSync,TA0006,Credential Access,Replicated domain credentials using DRSUAPI,Mimikatz,none,
+Pass-the-Hash Lateral Movement,high,T1550.002,Pass the Hash,TA0008,Lateral Movement,Used NTLM hash to authenticate to remote hosts,CrackMapExec,detected,EDR flagged suspicious NTLM auth
